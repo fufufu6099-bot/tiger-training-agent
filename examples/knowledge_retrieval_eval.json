@@ -1,0 +1,152 @@
+[
+  {
+    "id": "calibration-01",
+    "split": "calibration",
+    "question": "什么是推荐评估的 Recall@20 和 NDCG@20？二者有什么区别？",
+    "expected_note": "ranking-metrics.md"
+  },
+  {
+    "id": "calibration-02",
+    "split": "calibration",
+    "question": "最大步数和每轮 optimizer step 与早停计数有什么区别？",
+    "expected_note": "training-budget.md"
+  },
+  {
+    "id": "calibration-03",
+    "split": "calibration",
+    "question": "RQ-VAE 的语义 ID、碰撞率与导出的唯一编码数怎么理解？",
+    "expected_note": "tiger-semantic-id.md"
+  },
+  {
+    "id": "calibration-04",
+    "split": "calibration",
+    "question": "训练、验证、测试怎么划分才能避免数据泄漏？",
+    "expected_note": "data-split-and-leakage.md"
+  },
+  {
+    "id": "calibration-05",
+    "split": "calibration",
+    "question": "训练损失震荡发散并出现 NaN，先检查学习率和优化器哪一项？",
+    "expected_note": "learning-rate.md"
+  },
+  {
+    "id": "calibration-06",
+    "split": "calibration",
+    "question": "训练损失下降，验证损失却不断回升，应该怎么排查？",
+    "expected_note": "early-stopping.md"
+  },
+  {
+    "id": "calibration-07",
+    "split": "calibration",
+    "question": "同样的随机种子为什么训练结果还是不一样？",
+    "expected_note": "reproducibility.md"
+  },
+  {
+    "id": "calibration-08",
+    "split": "calibration",
+    "question": "怎么公平比较两次训练的验证分数，学习率和预算同时改了怎么办？",
+    "expected_note": "experiment-comparison.md"
+  },
+  {
+    "id": "calibration-09",
+    "split": "calibration",
+    "question": "推荐榜单里 Top-20 的命中率和排序位置要怎么看？",
+    "expected_note": "ranking-metrics.md"
+  },
+  {
+    "id": "calibration-10",
+    "split": "calibration",
+    "question": "验证指标不再变好，哪一轮的 checkpoint 应该保留？",
+    "expected_note": "early-stopping.md"
+  },
+  {
+    "id": "calibration-11",
+    "split": "calibration",
+    "question": "怎么把 Excel 的日期改成统一格式？",
+    "expected_note": null
+  },
+  {
+    "id": "calibration-12",
+    "split": "calibration",
+    "question": "如何给猫咪剪指甲？",
+    "expected_note": null
+  },
+  {
+    "id": "calibration-13",
+    "split": "calibration",
+    "question": "附近有哪些好吃的餐厅？",
+    "expected_note": null
+  },
+  {
+    "id": "calibration-14",
+    "split": "calibration",
+    "question": "怎么用 PowerPoint 做一份年终汇报？",
+    "expected_note": null
+  },
+  {
+    "id": "calibration-15",
+    "split": "calibration",
+    "question": "手机相机照片传输到电脑上怎么操作？",
+    "expected_note": null
+  },
+  {
+    "id": "calibration-16",
+    "split": "calibration",
+    "question": "帮我写一个 JavaScript 日期格式化函数。",
+    "expected_note": null
+  },
+  {
+    "id": "calibration-17",
+    "split": "calibration",
+    "question": "怎么计算员工考勤表中的迟到次数？",
+    "expected_note": null
+  },
+  {
+    "id": "calibration-18",
+    "split": "calibration",
+    "question": "我需要一个会议纪要模板，怎么写？",
+    "expected_note": null
+  },
+  {
+    "id": "holdout-01",
+    "split": "holdout",
+    "question": "run_tiger_10k 第 19 到 20 轮的训练损失、验证 NDCG@20 和 Recall@20 各怎么变？请标出看得出什么、证据还缺什么。",
+    "expected_note": "early-stopping.md"
+  },
+  {
+    "id": "holdout-02",
+    "split": "holdout",
+    "question": "run_tiger_10k 第 20 轮只增加了多少 optimizer step？结合 max_steps、num_epochs 和日志中的早停计数分析这次停止。",
+    "expected_note": "training-budget.md"
+  },
+  {
+    "id": "holdout-03",
+    "split": "holdout",
+    "question": "对照 run_tiger_rq_adamw 和 run_tiger_codes 的碰撞率、唯一编码数及输出形状。分别来自哪个阶段，是否能直接比较？",
+    "expected_note": "tiger-semantic-id.md"
+  },
+  {
+    "id": "holdout-04",
+    "split": "holdout",
+    "question": "验证集分数比测试集高，怎么排查分布差异和数据泄漏？",
+    "expected_note": "data-split-and-leakage.md"
+  },
+  {
+    "id": "holdout-05",
+    "split": "holdout",
+    "question": "帮我排一个健身计划，每一轮该锻炼多久？",
+    "expected_note": null
+  },
+  {
+    "id": "holdout-06",
+    "split": "holdout",
+    "question": "请给我一个提高英语词汇量的训练计划。",
+    "expected_note": null
+  },
+  {
+    "id": "holdout-07",
+    "split": "holdout",
+    "question": "如何在 Excel 图表横轴显示日期？",
+    "expected_note": null
+  }
+]

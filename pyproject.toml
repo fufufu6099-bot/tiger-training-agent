@@ -1,7 +1,7 @@
 [project]
 name = "retrieval-graph"
 version = "0.0.1"
-description = "Starter template for making a custom retrieval graph in LangGraph."
+description = "TIGER training diagnostics with LangGraph, experiment metrics and hybrid retrieval."
 authors = [
     { name = "William Fu-Hinthorn", email = "13333726+hinthornw@users.noreply.github.com" },
 ]
@@ -23,6 +23,11 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+local = ["fastembed>=0.9,<1", "numpy>=1.24", "pypdf>=5,<8"]
+ocr = [
+    "pypdfium2>=4.30,<6; python_version < '3.13'",
+    "rapidocr-onnxruntime>=1.4.4,<2; python_version < '3.13'",
+]
 dev = ["mypy>=1.11.1,<2.0.0", "ruff>=0.6.1"]
 
 [build-system]
@@ -63,13 +68,21 @@ lint.ignore = [
 ]
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["D", "UP"]
+"examples/local_retrieval_demo.py" = ["T201"]
+"examples/training_log.py" = ["T201"]
+"examples/tiger_log.py" = ["T201"]
 [tool.ruff.lint.pydocstyle]
 convention = "google"
 
+[[tool.mypy.overrides]]
+module = ["pypdfium2", "rapidocr_onnxruntime"]
+ignore_missing_imports = true
+
 [dependency-groups]
+test = ["pytest>=9.0.3"]
 dev = [
     "anyio>=4.7.0",
     "langgraph-cli[inmem]>=0.1.71",
     "mypy>=1.11.1,<2.0.0",
-    "pytest>=9.0.3",
+    { include-group = "test" },
 ]

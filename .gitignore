@@ -43,6 +43,37 @@ htmlcov/
 .coverage
 .coverage.*
 .cache
+.rag_store/
+
+# Local settings, credentials and private project notes
+.env.*
+!.env.example
+*.credential
+*.pem
+*.key
+/Gemini-训练实验排障Agent-项目记忆.md
+/TIGER-Agent-项目复习与面试自测.html
+/了解-Grill-Me.html
+/解释为何推荐-LangGraph.html
+/架构图.docx
+
+# External corpora stay local. Only publish the bundled experiment fixtures.
+/knowledge_base/paper/
+/knowledge_base/tiger_repo/
+/examples/runs/*
+!/examples/runs/run_a.csv
+!/examples/runs/run_b.csv
+!/examples/runs/tiger/
+/examples/runs/tiger/*
+!/examples/runs/tiger/run_tiger_10ep.json
+!/examples/runs/tiger/run_tiger_10k.json
+!/examples/runs/tiger/run_tiger_20k.json
+!/examples/runs/tiger/run_tiger_formal.json
+!/examples/runs/tiger/run_tiger_codes.json
+!/examples/runs/tiger/run_tiger_codes_formal.json
+!/examples/runs/tiger/run_tiger_rq_adamw.json
+!/examples/runs/tiger/run_tiger_rq_formal.json
+!/examples/runs/tiger/run_tiger_rq_paper.json
 nosetests.xml
 coverage.xml
 *.cover

@@ -1,0 +1,29 @@
+{
+  "source": "logs/generate_code-formal.log",
+  "stage": "tiger_codes",
+  "input_items": {
+    "value": 12101,
+    "line": 76
+  },
+  "initial_collision_rate": {
+    "value": 0.004297,
+    "line": 77
+  },
+  "final_unique_codes": {
+    "value": 12101,
+    "line": 78
+  },
+  "output": {
+    "shape": [
+      12101,
+      4
+    ],
+    "artifact": "Beauty/Beauty_t5_rqvae.npy",
+    "line": 79
+  },
+  "last_sinkhorn_pass": {
+    "pass": 30,
+    "groups": 44,
+    "line": 75
+  }
+}

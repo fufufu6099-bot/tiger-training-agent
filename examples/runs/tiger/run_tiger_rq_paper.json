@@ -1,0 +1,134 @@
+{
+  "source": "beauty-paper-8ZwDSI/rqvae.log",
+  "stage": "tiger_rqvae",
+  "config": {
+    "learner": "Adagrad",
+    "lr": 0.4,
+    "epochs": 20000,
+    "batch_size": 1024,
+    "eval_step": 100,
+    "lr_scheduler_type": "constant",
+    "warmup_epochs": 0,
+    "weight_decay": 0.0,
+    "loss_type": "mse",
+    "num_emb_list": [
+      256,
+      256,
+      256
+    ],
+    "e_dim": 32,
+    "layers": [
+      512,
+      256,
+      128
+    ],
+    "quant_loss_weight": 1.0,
+    "beta": 0.25,
+    "patience": 201,
+    "dropout_prob": 0.0,
+    "bn": false,
+    "kmeans_init": true,
+    "kmeans_iters": 100,
+    "sk_epsilons": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sk_iters": 50,
+    "data_path": "Beauty/item_emb.parquet"
+  },
+  "config_line": 2,
+  "epochs_observed": 1338,
+  "collision_evaluations": 13,
+  "first_training": {
+    "epoch": 0,
+    "train_loss": 7.24835356404908e+17,
+    "reconstruction_loss": 731717984.7107,
+    "line": 45
+  },
+  "last_training": {
+    "epoch": 1337,
+    "train_loss": 0.0022,
+    "reconstruction_loss": 0.0022,
+    "line": 2760
+  },
+  "last_collision_evaluation": {
+    "epoch": 1299,
+    "collision_rate": 0.999917,
+    "line": 2683
+  },
+  "lowest_logged_collision": {
+    "epoch": 99,
+    "collision_rate": 0.999917,
+    "line": 247
+  },
+  "reported_best": {},
+  "early_stop_line": null,
+  "history": [
+    {
+      "epoch": 99,
+      "collision_rate": 0.999917,
+      "line": 247
+    },
+    {
+      "epoch": 199,
+      "collision_rate": 0.999917,
+      "line": 450
+    },
+    {
+      "epoch": 299,
+      "collision_rate": 0.999917,
+      "line": 653
+    },
+    {
+      "epoch": 399,
+      "collision_rate": 0.999917,
+      "line": 856
+    },
+    {
+      "epoch": 499,
+      "collision_rate": 0.999917,
+      "line": 1059
+    },
+    {
+      "epoch": 599,
+      "collision_rate": 0.999917,
+      "line": 1262
+    },
+    {
+      "epoch": 699,
+      "collision_rate": 0.999917,
+      "line": 1465
+    },
+    {
+      "epoch": 799,
+      "collision_rate": 0.999917,
+      "line": 1668
+    },
+    {
+      "epoch": 899,
+      "collision_rate": 0.999917,
+      "line": 1871
+    },
+    {
+      "epoch": 999,
+      "collision_rate": 0.999917,
+      "line": 2074
+    },
+    {
+      "epoch": 1099,
+      "collision_rate": 0.999917,
+      "line": 2277
+    },
+    {
+      "epoch": 1199,
+      "collision_rate": 0.999917,
+      "line": 2480
+    },
+    {
+      "epoch": 1299,
+      "collision_rate": 0.999917,
+      "line": 2683
+    }
+  ]
+}

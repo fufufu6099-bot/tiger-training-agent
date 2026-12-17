@@ -1,17 +1,11 @@
-# This workflow will run integration tests for the current project once per day
-
-name: Integration Tests
+name: Upstream template integration tests
 
 on:
-  schedule:
-    - cron: "37 14 * * *" # Run at 7:37 AM Pacific Time (14:37 UTC) every day
-  workflow_dispatch: # Allows triggering the workflow manually in GitHub UI
+  workflow_dispatch:
 
 permissions:
   contents: read
 
-# If another scheduled run starts while this workflow is still running,
-# cancel the earlier run in favor of the next run.
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true

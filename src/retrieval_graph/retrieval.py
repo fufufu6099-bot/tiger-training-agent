@@ -110,10 +110,17 @@ def make_retriever(
 ) -> Generator[VectorStoreRetriever, None, None]:
     """Create a retriever for the agent, based on the current configuration."""
     configuration = IndexConfiguration.from_runnable_config(config)
-    embedding_model = make_text_encoder(configuration.embedding_model)
     user_id = configuration.user_id
     if not user_id:
         raise ValueError("Please provide a valid user_id in the configuration.")
+
+    if configuration.retriever_provider == "memory":
+        from retrieval_graph.local_retrieval import make_memory_retriever
+
+        yield make_memory_retriever(configuration)
+        return
+
+    embedding_model = make_text_encoder(configuration.embedding_model)
     match configuration.retriever_provider:
         case "elastic" | "elastic-local":
             with make_elastic_retriever(configuration, embedding_model) as retriever:

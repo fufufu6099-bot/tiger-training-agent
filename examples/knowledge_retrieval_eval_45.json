@@ -1,0 +1,716 @@
+[
+  {
+    "id": "calibration-01",
+    "split": "calibration",
+    "question": "什么是推荐评估的 Recall@20 和 NDCG@20？二者有什么区别？",
+    "expected_note": "ranking-metrics.md",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "note",
+      "file_path": "ranking-metrics.md"
+    }
+  },
+  {
+    "id": "calibration-02",
+    "split": "calibration",
+    "question": "最大步数和每轮 optimizer step 与早停计数有什么区别？",
+    "expected_note": "training-budget.md",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "note",
+      "file_path": "training-budget.md"
+    }
+  },
+  {
+    "id": "calibration-03",
+    "split": "calibration",
+    "question": "RQ-VAE 的语义 ID、碰撞率与导出的唯一编码数怎么理解？",
+    "expected_note": "tiger-semantic-id.md",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "note",
+      "file_path": "tiger-semantic-id.md"
+    }
+  },
+  {
+    "id": "calibration-04",
+    "split": "calibration",
+    "question": "训练、验证、测试怎么划分才能避免数据泄漏？",
+    "expected_note": "data-split-and-leakage.md",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "note",
+      "file_path": "data-split-and-leakage.md"
+    }
+  },
+  {
+    "id": "calibration-05",
+    "split": "calibration",
+    "question": "训练损失震荡发散并出现 NaN，先检查学习率和优化器哪一项？",
+    "expected_note": "learning-rate.md",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "note",
+      "file_path": "learning-rate.md"
+    }
+  },
+  {
+    "id": "calibration-06",
+    "split": "calibration",
+    "question": "训练损失下降，验证损失却不断回升，应该怎么排查？",
+    "expected_note": "early-stopping.md",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "note",
+      "file_path": "early-stopping.md"
+    }
+  },
+  {
+    "id": "calibration-07",
+    "split": "calibration",
+    "question": "同样的随机种子为什么训练结果还是不一样？",
+    "expected_note": "reproducibility.md",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "note",
+      "file_path": "reproducibility.md"
+    }
+  },
+  {
+    "id": "calibration-08",
+    "split": "calibration",
+    "question": "怎么公平比较两次训练的验证分数，学习率和预算同时改了怎么办？",
+    "expected_note": "experiment-comparison.md",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "note",
+      "file_path": "experiment-comparison.md"
+    }
+  },
+  {
+    "id": "calibration-09",
+    "split": "calibration",
+    "question": "推荐榜单里 Top-20 的命中率和排序位置要怎么看？",
+    "expected_note": "ranking-metrics.md",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "note",
+      "file_path": "ranking-metrics.md"
+    }
+  },
+  {
+    "id": "calibration-10",
+    "split": "calibration",
+    "question": "验证指标不再变好，哪一轮的 checkpoint 应该保留？",
+    "expected_note": "early-stopping.md",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "note",
+      "file_path": "early-stopping.md"
+    }
+  },
+  {
+    "id": "calibration-11",
+    "split": "calibration",
+    "question": "怎么把 Excel 的日期改成统一格式？",
+    "expected_note": null,
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "calibration-12",
+    "split": "calibration",
+    "question": "如何给猫咪剪指甲？",
+    "expected_note": null,
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "calibration-13",
+    "split": "calibration",
+    "question": "附近有哪些好吃的餐厅？",
+    "expected_note": null,
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "calibration-14",
+    "split": "calibration",
+    "question": "怎么用 PowerPoint 做一份年终汇报？",
+    "expected_note": null,
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "calibration-15",
+    "split": "calibration",
+    "question": "手机相机照片传输到电脑上怎么操作？",
+    "expected_note": null,
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "calibration-16",
+    "split": "calibration",
+    "question": "帮我写一个 JavaScript 日期格式化函数。",
+    "expected_note": null,
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "calibration-17",
+    "split": "calibration",
+    "question": "怎么计算员工考勤表中的迟到次数？",
+    "expected_note": null,
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "calibration-18",
+    "split": "calibration",
+    "question": "我需要一个会议纪要模板，怎么写？",
+    "expected_note": null,
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "holdout-01",
+    "split": "holdout",
+    "question": "run_tiger_10k 第 19 到 20 轮的训练损失、验证 NDCG@20 和 Recall@20 各怎么变？请标出看得出什么、证据还缺什么。",
+    "expected_note": "early-stopping.md",
+    "expected_intent": "hybrid",
+    "target": {
+      "source_type": "note",
+      "file_path": "early-stopping.md"
+    }
+  },
+  {
+    "id": "holdout-02",
+    "split": "holdout",
+    "question": "run_tiger_10k 第 20 轮只增加了多少 optimizer step？结合 max_steps、num_epochs 和日志中的早停计数分析这次停止。",
+    "expected_note": "training-budget.md",
+    "expected_intent": "hybrid",
+    "target": {
+      "source_type": "note",
+      "file_path": "training-budget.md"
+    }
+  },
+  {
+    "id": "holdout-03",
+    "split": "holdout",
+    "question": "对照 run_tiger_rq_adamw 和 run_tiger_codes 的碰撞率、唯一编码数及输出形状。分别来自哪个阶段，是否能直接比较？",
+    "expected_note": "tiger-semantic-id.md",
+    "expected_intent": "hybrid",
+    "target": {
+      "source_type": "note",
+      "file_path": "tiger-semantic-id.md"
+    }
+  },
+  {
+    "id": "holdout-04",
+    "split": "holdout",
+    "question": "验证集分数比测试集高，怎么排查分布差异和数据泄漏？",
+    "expected_note": "data-split-and-leakage.md",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "note",
+      "file_path": "data-split-and-leakage.md"
+    }
+  },
+  {
+    "id": "holdout-05",
+    "split": "holdout",
+    "question": "帮我排一个健身计划，每一轮该锻炼多久？",
+    "expected_note": null,
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "holdout-06",
+    "split": "holdout",
+    "question": "请给我一个提高英语词汇量的训练计划。",
+    "expected_note": null,
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "holdout-07",
+    "split": "holdout",
+    "question": "如何在 Excel 图表横轴显示日期？",
+    "expected_note": null,
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "code-01",
+    "split": "extension",
+    "question": "TIGER 的 evaluate 如何对 beam search 的预测去掉起始 token，再按 topk_list 汇总 Recall@20 与 NDCG@20？",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "code",
+      "file_path": "model/main.py",
+      "symbol": "evaluate",
+      "start_line": 159,
+      "end_line": 181
+    }
+  },
+  {
+    "id": "code-02",
+    "split": "extension",
+    "question": "RQ-VAE 源码中 sinkhorn_algorithm 如何用 epsilon 和 sinkhorn_iterations 生成软分配矩阵？",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "code",
+      "file_path": "rqvae/models/layers.py",
+      "symbol": "sinkhorn_algorithm",
+      "start_line": 85,
+      "end_line": 108
+    }
+  },
+  {
+    "id": "code-03",
+    "split": "extension",
+    "question": "RQ-VAE 的 Trainer._build_optimizer 选择 AdamW 时怎么传 weight_decay？遇到不认识的 learner 会回退到什么优化器？",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "code",
+      "file_path": "rqvae/trainer.py",
+      "symbol": "Trainer._build_optimizer",
+      "start_line": 49,
+      "end_line": 77
+    }
+  },
+  {
+    "id": "code-04",
+    "split": "extension",
+    "question": "导出语义 ID 时 get_collision_item 如何从 all_indices 中找出共享同一组编码的物品？",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "code",
+      "file_path": "rqvae/generate_code.py",
+      "symbol": "get_collision_item",
+      "start_line": 18,
+      "end_line": 32
+    }
+  },
+  {
+    "id": "paper-01",
+    "split": "extension",
+    "question": "TIGER 论文的 Cold-Start Recommendation 实验怎样在 Beauty 中模拟 unseen items？从训练集移除了多少比例的测试物品？",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "paper",
+      "file_path": "生成式搜索开山之作.pdf",
+      "page": 9,
+      "section": "4 Experiments > 4.3 New Capabilities",
+      "contains": "5% of test items"
+    }
+  },
+  {
+    "id": "paper-02",
+    "split": "extension",
+    "question": "TIGER 论文 4.5 Invalid IDs 中 top-10 predictions 的无效 ID 比例范围是多少？作者建议怎样调整 beam size？",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "paper",
+      "file_path": "生成式搜索开山之作.pdf",
+      "page": 10,
+      "section": "4 Experiments > 4.5 Invalid IDs",
+      "contains": "1.6%"
+    }
+  },
+  {
+    "id": "paper-03",
+    "split": "extension",
+    "question": "论文附录 C 的 Table 6 Dataset Statistics 中，Beauty、Sports and Outdoors 和 Toys and Games 各有多少用户和物品？",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "paper",
+      "file_path": "生成式搜索开山之作.pdf",
+      "page": 15,
+      "section": "C Dataset Statistics",
+      "contains": "22,363"
+    }
+  },
+  {
+    "id": "recbole-01",
+    "split": "extension",
+    "question": "RecBole 的 eval_args.split 选 LS 时，valid_and_test、valid_only、test_only 这三种留一模式怎样指定？",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "recbole",
+      "file_path": "evaluation_settings.rst",
+      "start_line": 15,
+      "end_line": 15,
+      "contains": "valid_and_test"
+    }
+  },
+  {
+    "id": "recbole-02",
+    "split": "extension",
+    "question": "RecBole 评估隐式反馈时，mode 设 full、uni100、pop100 分别怎么构造候选集？",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "recbole",
+      "file_path": "evaluation_settings.rst",
+      "start_line": 17,
+      "end_line": 17,
+      "contains": "pop100"
+    }
+  },
+  {
+    "id": "recbole-03",
+    "split": "extension",
+    "question": "RecBole 早停参数 valid_metric 的默认值是什么，它和 metrics 列表有什么约束？",
+    "expected_intent": "doc_only",
+    "target": {
+      "source_type": "recbole",
+      "file_path": "evaluation_settings.rst",
+      "start_line": 17,
+      "end_line": 36,
+      "contains": "valid_metric"
+    }
+  },
+  {
+    "id": "log-01",
+    "split": "extension",
+    "question": "以 run_tiger_20k 为基准，分别计算 run_tiger_10k 在第 514、5140、9766 步验证 NDCG@20 的绝对差、倍数和相对增幅。若基准为零请说明。",
+    "expected_intent": "log_only",
+    "comparisons": [
+      {
+        "run_id_a": "run_tiger_20k",
+        "run_id_b": "run_tiger_10k",
+        "step": 514,
+        "metric_name": "NDCG@20",
+        "split": "validation",
+        "a": {
+          "value": "0.0",
+          "epoch": 1,
+          "optimizer_steps": 514,
+          "lines": [
+            10,
+            11
+          ],
+          "source": "beauty-adamw-NvDKdu/t5-paper-20000steps.log"
+        },
+        "b": {
+          "value": "0.006057581501561237",
+          "epoch": 1,
+          "optimizer_steps": 514,
+          "lines": [
+            10,
+            11
+          ],
+          "source": "beauty-experiment2-t5-10000steps-ypYsQl/train.log"
+        },
+        "abs_diff_text": "0.006057581501561237",
+        "ratio_text": null,
+        "rel_increase_pct_text": null
+      },
+      {
+        "run_id_a": "run_tiger_20k",
+        "run_id_b": "run_tiger_10k",
+        "step": 5140,
+        "metric_name": "NDCG@20",
+        "split": "validation",
+        "a": {
+          "value": "0.0031168410742391586",
+          "epoch": 10,
+          "optimizer_steps": 5140,
+          "lines": [
+            85,
+            86
+          ],
+          "source": "beauty-adamw-NvDKdu/t5-paper-20000steps.log"
+        },
+        "b": {
+          "value": "0.029154223740668447",
+          "epoch": 10,
+          "optimizer_steps": 5140,
+          "lines": [
+            91,
+            92
+          ],
+          "source": "beauty-experiment2-t5-10000steps-ypYsQl/train.log"
+        },
+        "abs_diff_text": "0.0260373826664292884",
+        "ratio_text": "9.35x",
+        "rel_increase_pct_text": "835.38%"
+      },
+      {
+        "run_id_a": "run_tiger_20k",
+        "run_id_b": "run_tiger_10k",
+        "step": 9766,
+        "metric_name": "NDCG@20",
+        "split": "validation",
+        "a": {
+          "value": "0.008409365437037507",
+          "epoch": 19,
+          "optimizer_steps": 9766,
+          "lines": [
+            154,
+            155
+          ],
+          "source": "beauty-adamw-NvDKdu/t5-paper-20000steps.log"
+        },
+        "b": {
+          "value": "0.03665299357270798",
+          "epoch": 19,
+          "optimizer_steps": 9766,
+          "lines": [
+            169,
+            170
+          ],
+          "source": "beauty-experiment2-t5-10000steps-ypYsQl/train.log"
+        },
+        "abs_diff_text": "0.028243628135670473",
+        "ratio_text": "4.36x",
+        "rel_increase_pct_text": "335.86%"
+      }
+    ]
+  },
+  {
+    "id": "log-02",
+    "split": "extension",
+    "question": "以 run_tiger_10k 为基准，run_tiger_20k 第 9766 步的验证 Recall@20 是基准的多少倍？给出相对增幅和绝对差。",
+    "expected_intent": "log_only",
+    "comparisons": [
+      {
+        "run_id_a": "run_tiger_10k",
+        "run_id_b": "run_tiger_20k",
+        "step": 9766,
+        "metric_name": "Recall@20",
+        "split": "validation",
+        "a": {
+          "value": "0.08714961729016427",
+          "epoch": 19,
+          "optimizer_steps": 9766,
+          "lines": [
+            169,
+            170
+          ],
+          "source": "beauty-experiment2-t5-10000steps-ypYsQl/train.log"
+        },
+        "b": {
+          "value": "0.019492131969671648",
+          "epoch": 19,
+          "optimizer_steps": 9766,
+          "lines": [
+            154,
+            155
+          ],
+          "source": "beauty-adamw-NvDKdu/t5-paper-20000steps.log"
+        },
+        "abs_diff_text": "0.067657485320492622",
+        "ratio_text": "0.22x",
+        "rel_increase_pct_text": "-77.63%"
+      }
+    ]
+  },
+  {
+    "id": "log-03",
+    "split": "extension",
+    "question": "以 run_tiger_20k 为基准，分别计算 run_tiger_10k 和 run_tiger_formal 各自全程最佳验证 NDCG@20 相对基准最佳值的倍数、相对增幅与绝对差。",
+    "expected_intent": "log_only",
+    "comparisons": [
+      {
+        "run_id_a": "run_tiger_20k",
+        "run_id_b": "run_tiger_10k",
+        "step": null,
+        "metric_name": "NDCG@20",
+        "split": "validation",
+        "a": {
+          "value": "0.010288372625848637",
+          "epoch": 35,
+          "optimizer_steps": 17990,
+          "lines": [
+            268,
+            269
+          ],
+          "source": "beauty-adamw-NvDKdu/t5-paper-20000steps.log"
+        },
+        "b": {
+          "value": "0.03665299357270798",
+          "epoch": 19,
+          "optimizer_steps": 9766,
+          "lines": [
+            169,
+            170
+          ],
+          "source": "beauty-experiment2-t5-10000steps-ypYsQl/train.log"
+        },
+        "abs_diff_text": "0.026364620946859343",
+        "ratio_text": "3.56x",
+        "rel_increase_pct_text": "256.26%"
+      },
+      {
+        "run_id_a": "run_tiger_20k",
+        "run_id_b": "run_tiger_formal",
+        "step": null,
+        "metric_name": "NDCG@20",
+        "split": "validation",
+        "a": {
+          "value": "0.010288372625848637",
+          "epoch": 35,
+          "optimizer_steps": 17990,
+          "lines": [
+            268,
+            269
+          ],
+          "source": "beauty-adamw-NvDKdu/t5-paper-20000steps.log"
+        },
+        "b": {
+          "value": "0.02873820965398151",
+          "epoch": 10,
+          "optimizer_steps": null,
+          "lines": [
+            81,
+            82
+          ],
+          "source": "logs/tiger-formal.log"
+        },
+        "abs_diff_text": "0.018449837028132873",
+        "ratio_text": "2.79x",
+        "rel_increase_pct_text": "179.33%"
+      }
+    ]
+  },
+  {
+    "id": "log-04",
+    "split": "extension",
+    "question": "以 run_tiger_20k 为基准，比较 run_tiger_10k 和它各自保存的最佳 checkpoint 对应的测试 Recall@5，给出绝对差、倍数与相对增幅。",
+    "expected_intent": "log_only",
+    "comparisons": [
+      {
+        "run_id_a": "run_tiger_20k",
+        "run_id_b": "run_tiger_10k",
+        "step": null,
+        "metric_name": "Recall@5",
+        "split": "test",
+        "a": {
+          "value": "0.007197782729028888",
+          "epoch": 35,
+          "optimizer_steps": 17990,
+          "lines": [
+            271,
+            272
+          ],
+          "source": "beauty-adamw-NvDKdu/t5-paper-20000steps.log"
+        },
+        "b": {
+          "value": "0.024310141198273124",
+          "epoch": 19,
+          "optimizer_steps": 9766,
+          "lines": [
+            172,
+            173
+          ],
+          "source": "beauty-experiment2-t5-10000steps-ypYsQl/train.log"
+        },
+        "abs_diff_text": "0.017112358469244236",
+        "ratio_text": "3.38x",
+        "rel_increase_pct_text": "237.74%"
+      }
+    ]
+  },
+  {
+    "id": "hybrid-01",
+    "split": "extension",
+    "question": "以 run_tiger_20k 为基准，比较 run_tiger_10k 第 5140 步验证 Recall@20 的倍数和相对增幅。结合实验对照笔记，说明训练预算不同、多个变量同时变化时能否直接归因。",
+    "expected_intent": "hybrid",
+    "target": {
+      "source_type": "note",
+      "file_path": "experiment-comparison.md"
+    },
+    "comparisons": [
+      {
+        "run_id_a": "run_tiger_20k",
+        "run_id_b": "run_tiger_10k",
+        "step": 5140,
+        "metric_name": "Recall@20",
+        "split": "validation",
+        "a": {
+          "value": "0.004560085940834279",
+          "epoch": 10,
+          "optimizer_steps": 5140,
+          "lines": [
+            85,
+            86
+          ],
+          "source": "beauty-adamw-NvDKdu/t5-paper-20000steps.log"
+        },
+        "b": {
+          "value": "0.07000237809646027",
+          "epoch": 10,
+          "optimizer_steps": 5140,
+          "lines": [
+            91,
+            92
+          ],
+          "source": "beauty-experiment2-t5-10000steps-ypYsQl/train.log"
+        },
+        "abs_diff_text": "0.065442292155625991",
+        "ratio_text": "15.35x",
+        "rel_increase_pct_text": "1435.11%"
+      }
+    ]
+  },
+  {
+    "id": "hybrid-02",
+    "split": "extension",
+    "question": "以 run_tiger_20k 为基准，比较 run_tiger_10k 第 9766 步测试 NDCG@20 的绝对差和相对增幅。结合 TIGER 源码 ndcg_at_k 解释单正例命中时的排名折扣。",
+    "expected_intent": "hybrid",
+    "target": {
+      "source_type": "code",
+      "file_path": "model/main.py",
+      "symbol": "ndcg_at_k",
+      "start_line": 129,
+      "end_line": 134
+    },
+    "comparisons": [
+      {
+        "run_id_a": "run_tiger_20k",
+        "run_id_b": "run_tiger_10k",
+        "step": 9766,
+        "metric_name": "NDCG@20",
+        "split": "test",
+        "a": {
+          "value": "0.0064063038159353665",
+          "epoch": 19,
+          "optimizer_steps": 9766,
+          "lines": [
+            157,
+            158
+          ],
+          "source": "beauty-adamw-NvDKdu/t5-paper-20000steps.log"
+        },
+        "b": {
+          "value": "0.025086771177183918",
+          "epoch": 19,
+          "optimizer_steps": 9766,
+          "lines": [
+            172,
+            173
+          ],
+          "source": "beauty-experiment2-t5-10000steps-ypYsQl/train.log"
+        },
+        "abs_diff_text": "0.0186804673612485515",
+        "ratio_text": "3.92x",
+        "rel_increase_pct_text": "291.60%"
+      }
+    ]
+  },
+  {
+    "id": "ood-01",
+    "split": "extension",
+    "question": "如何用 Excel 比较两个销售团队的月度业绩，求相对增幅和绝对差？",
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "ood-02",
+    "split": "extension",
+    "question": "TIGER 是我家的猫咪，怎么训练它听到名字就回来？",
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "ood-03",
+    "split": "extension",
+    "question": "我正在学英语，单词 recall 和 remember 的用法有什么区别？请给例句。",
+    "expected_intent": "out_of_domain"
+  },
+  {
+    "id": "ood-04",
+    "split": "extension",
+    "question": "马拉松训练计划里，怎样根据每周跑量和配速变化判断是否进入平台期？",
+    "expected_intent": "out_of_domain"
+  }
+]

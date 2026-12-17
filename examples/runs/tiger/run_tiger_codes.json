@@ -1,0 +1,29 @@
+{
+  "source": "beauty-adamw-NvDKdu/generate-code.log",
+  "stage": "tiger_codes",
+  "input_items": {
+    "value": 12101,
+    "line": 78
+  },
+  "initial_collision_rate": {
+    "value": 0.001487,
+    "line": 79
+  },
+  "final_unique_codes": {
+    "value": 12101,
+    "line": 80
+  },
+  "output": {
+    "shape": [
+      12101,
+      4
+    ],
+    "artifact": "beauty-adamw-NvDKdu/Beauty_t5_rqvae.npy",
+    "line": 81
+  },
+  "last_sinkhorn_pass": {
+    "pass": 30,
+    "groups": 16,
+    "line": 77
+  }
+}
